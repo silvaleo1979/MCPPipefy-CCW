@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv*/
+
+# Build artifacts
+build/
+*.spec
+
+# Claude Code
+.claude/
+
+# Node (legado)
+node_modules/
